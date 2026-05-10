@@ -1,0 +1,21 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs and raw diagnostic files
+*.log
+*.etl
+*.dmp
+*.evtx
+*.nfo
+
+# Large videos
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# Personal/private files
+private/
+raw-logs/
+unredacted/
