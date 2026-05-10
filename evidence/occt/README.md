@@ -19,3 +19,5 @@ occt-cpu-test-result.png
 ## Observations
 
 OCCT results did not conclusively prove PSU failure. GPU-related behavior and power/clock drops remained suspicious during fault conditions.
+
+// in OCCT_GPU_Crash, The GPU power dipped causing a 153 error. 
